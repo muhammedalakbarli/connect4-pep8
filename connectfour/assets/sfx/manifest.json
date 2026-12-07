@@ -1,0 +1,79 @@
+{
+  "disc_land_board": [
+    "disc_land_board_1.wav",
+    "disc_land_board_2.wav",
+    "disc_land_board_3.wav"
+  ],
+  "disc_land_disc": [
+    "disc_land_disc_1.wav",
+    "disc_land_disc_2.wav",
+    "disc_land_disc_3.wav",
+    "disc_land_disc_4.wav"
+  ],
+  "disc_bounce": [
+    "disc_bounce_1.wav",
+    "disc_bounce_2.wav",
+    "disc_bounce_3.wav"
+  ],
+  "board_clear": [
+    "board_clear_1.wav",
+    "board_clear_2.wav",
+    "board_clear_3.wav",
+    "board_clear_4.wav"
+  ],
+  "disc_pickup": [
+    "disc_pickup_1.wav",
+    "disc_pickup_2.wav"
+  ],
+  "ui_hover": [
+    "ui_hover_1.wav"
+  ],
+  "ui_click": [
+    "ui_click_1.wav"
+  ],
+  "ui_confirm": [
+    "ui_confirm_1.wav"
+  ],
+  "ui_back": [
+    "ui_back_1.wav"
+  ],
+  "ui_toggle": [
+    "ui_toggle_1.wav"
+  ],
+  "ui_slider": [
+    "ui_slider_1.wav"
+  ],
+  "ui_open": [
+    "ui_open_1.wav"
+  ],
+  "ui_close": [
+    "ui_close_1.wav"
+  ],
+  "ui_error": [
+    "ui_error_1.wav"
+  ],
+  "hint": [
+    "hint_1.wav"
+  ],
+  "win_tick": [
+    "win_tick_1.wav",
+    "win_tick_2.wav",
+    "win_tick_3.wav",
+    "win_tick_4.wav"
+  ],
+  "screenshot": [
+    "screenshot_1.wav"
+  ],
+  "jingle_win": [
+    "jingle_win_1.wav"
+  ],
+  "jingle_lose": [
+    "jingle_lose_1.wav"
+  ],
+  "jingle_draw": [
+    "jingle_draw_1.wav"
+  ],
+  "jingle_achievement": [
+    "jingle_achievement_1.wav"
+  ]
+}

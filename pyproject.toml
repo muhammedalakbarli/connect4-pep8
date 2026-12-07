@@ -1,0 +1,45 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "connect-four-desktop"
+description = "Connect Four desktop game with a bitboard engine, written in Python"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT AND CC0-1.0 AND CC-BY-4.0 AND OFL-1.1"
+license-files = [
+    "LICENSE",
+    "connectfour/assets/CREDITS.md",
+    "connectfour/assets/fonts/OFL.txt",
+]
+authors = [{ name = "Mahammad Alakbarli" }]
+keywords = ["connect-four", "game", "pygame", "bitboard", "negamax"]
+classifiers = [
+    "Environment :: X11 Applications",
+    "Programming Language :: Python :: 3",
+    "Topic :: Games/Entertainment :: Board Games",
+]
+dependencies = ["pygame-ce>=2.5", "numpy>=1.26"]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+dev = ["flake8>=7", "pytest>=8"]
+
+[project.gui-scripts]
+connectfour = "connectfour.app:main"
+
+[project.urls]
+Source = "https://github.com/muhammedalakbarli/connect4-pep8"
+
+[tool.hatch.version]
+path = "connectfour/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["connectfour"]
+
+[tool.hatch.build.targets.sdist]
+exclude = ["/docs", "/.github"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
