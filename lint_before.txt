@@ -1,0 +1,13 @@
+connect4_original.py:4:1: E302 expected 2 blank lines, found 1
+connect4_original.py:8:1: E302 expected 2 blank lines, found 1
+connect4_original.py:16:1: E302 expected 2 blank lines, found 1
+connect4_original.py:20:1: E302 expected 2 blank lines, found 1
+connect4_original.py:28:1: E302 expected 2 blank lines, found 1
+connect4_original.py:29:80: E501 line too long (83 > 79 characters)
+connect4_original.py:56:1: E302 expected 2 blank lines, found 1
+connect4_original.py:60:1: E302 expected 2 blank lines, found 1
+connect4_original.py:71:1: W293 blank line contains whitespace
+connect4_original.py:73:80: E501 line too long (106 > 79 characters)
+connect4_original.py:88:80: E501 line too long (89 > 79 characters)
+connect4_original.py:97:1: E305 expected 2 blank lines after class or function definition, found 1
+connect4_original.py:98:16: W292 no newline at end of file
